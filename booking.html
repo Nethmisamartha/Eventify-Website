@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking - Eventify</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Eventify</h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+               <button id="themeToggle" class="theme-btn">
+             Dark Mode
+             </button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Book Your Event</h1>
+            <p>Let's plan something unforgettable together.</p>
+        </div>
+    </section>
+
+    <section class="services">
+
+        <h2>Event Booking Form</h2>
+
+        <form id="bookingForm" class="booking-form">
+
+            <label>Full Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone"
+                   placeholder="Enter your phone number" required>
+
+            <label>Event Type</label>
+            <select id="eventType" required>
+                <option value="">Select Event Type</option>
+                <option value="Wedding">Wedding</option>
+                <option value="Birthday">Birthday</option>
+                <option value="Corporate">Corporate Event</option>
+            </select>
+
+            <label>Event Package</label>
+            <select id="package" required>
+                <option value="">Select Package</option>
+                <option value="150000">Wedding - Rs. 150,000</option>
+                <option value="50000">Birthday - Rs. 50,000</option>
+                <option value="200000">Corporate - Rs. 200,000</option>
+            </select>
+
+            <label>Event Date</label>
+            <input type="date" id="eventDate" required>
+
+            <label>Number of Guests</label>
+            <input type="number" id="guests"
+                   min="1" placeholder="Enter number of guests" required>
+
+            
+             <!-- Dynamic Additional Services -->
+
+             <h3>Additional Event Services</h3>
+
+              <div id="dynamicServices">
+
+              <div class="dynamic-service">
+                    <label>
+               <input type="checkbox" class="extra" value="15000">
+                Photography - Rs. 15,000
+                   </label>
+                 </div>
+
+                <div class="dynamic-service">
+                   <label>
+             <input type="checkbox" class="extra" value="10000">
+             Decorations - Rs. 10,000
+                   </label>
+                 </div>
+
+               <div class="dynamic-service">
+                <label>
+              <input type="checkbox" class="extra" value="20000">
+               Music - Rs. 20,000
+            </label>
+        </div>
+
+  
+             </div>
+
+            <div class="add-service">
+
+               <h3>Add New Service</h3>
+
+              <input type="text" id="newServiceName"
+           placeholder="Enter service name">
+
+             <input type="number" id="newServicePrice"
+               placeholder="Enter service price" min="1">
+
+                 <button type="button" class="btn"
+                  id="addServiceBtn">
+                   Add Service
+                 </button>
+
+               </div>
+
+
+               
+           <!-- Budget Calculator -->
+
+           <div class="budget-box">
+
+           <h3>Event Budget Summary</h3>
+
+           <p>Package Price:
+            Rs. <span id="packageCost">0</span>
+            </p>
+
+           <p>Guest Cost:
+            Rs. <span id="guestCost">0</span>
+            </p>
+
+              <p>Additional Services:
+              Rs. <span id="extraCost">0</span>
+             </p>
+
+             <hr>
+
+             <h3>Total Estimated Cost:
+                 Rs. <span id="totalCost">0</span>
+                        </h3>
+
+                 </div>
+
+            <label>Special Requests</label>
+            <textarea id="requests"
+                      placeholder="Enter your special requests"></textarea>
+
+            <button type="submit" class="btn">
+                Submit Booking
+            </button>
+
+              <button type="button" class="btn" id="loadBookingBtn">
+               Load Last Saved Booking
+          </button>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Eventify. All Rights Reserved.</p>
+    </footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

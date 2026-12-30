@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Packages - Eventify</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Eventify</h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+             <button id="themeToggle" class="theme-btn">
+             Dark Mode
+            </button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Our Event Packages</h1>
+            <p>Choose the perfect package for your special occasion.</p>
+        </div>
+    </section>
+
+    <!-- SEARCH AND FILTER -->
+
+    <section class="filter-section">
+
+        <h2>Find Your Perfect Event Package</h2>
+
+        <div class="filter-container">
+
+            <input
+                type="text"
+                id="searchPackage"
+                placeholder="Search event packages..."
+            >
+
+            <select id="eventFilter">
+                <option value="all">All Event Types</option>
+                <option value="wedding">Wedding</option>
+                <option value="birthday">Birthday</option>
+                <option value="corporate">Corporate</option>
+            </select>
+
+            <select id="budgetFilter">
+                <option value="all">All Budgets</option>
+                <option value="50000">Up to Rs. 50,000</option>
+                <option value="150000">Up to Rs. 150,000</option>
+                <option value="200000">Up to Rs. 200,000</option>
+            </select>
+
+            <button type="button" class="btn" id="resetFilter">
+                Reset Filters
+            </button>
+
+        </div>
+
+        <p id="noResults" class="no-results">
+            No matching packages found.
+        </p>
+
+    </section>
+
+    <!-- EVENT PACKAGES -->
+
+    <section class="services">
+
+        <h2>Choose Your Package</h2>
+
+        <div class="service-container" id="packageContainer">
+
+            <div class="service-card package-card"
+                 data-name="Wedding Package"
+                 data-type="wedding"
+                 data-price="150000">
+
+                <h3>Wedding Package</h3>
+                <h2>Rs. 150,000</h2>
+                <p>Beautiful wedding decorations.</p>
+                <p>Professional photography.</p>
+                <p>Floral arrangements.</p>
+                <p>Guest seating arrangements.</p>
+                <br>
+                <a href="booking.html" class="btn">Book Now</a>
+
+            </div>
+
+            <div class="service-card package-card"
+                 data-name="Birthday Package"
+                 data-type="birthday"
+                 data-price="50000">
+
+                <h3>Birthday Package</h3>
+                <h2>Rs. 50,000</h2>
+                <p>Birthday decorations.</p>
+                <p>Birthday cake arrangements.</p>
+                <p>Music and entertainment.</p>
+                <p>Photography services.</p>
+                <br>
+                <a href="booking.html" class="btn">Book Now</a>
+
+            </div>
+
+            <div class="service-card package-card"
+                 data-name="Corporate Package"
+                 data-type="corporate"
+                 data-price="200000">
+
+                <h3>Corporate Package</h3>
+                <h2>Rs. 200,000</h2>
+                <p>Professional event setup.</p>
+                <p>Conference arrangements.</p>
+                <p>Sound system facilities.</p>
+                <p>Refreshments.</p>
+                <br>
+                <a href="booking.html" class="btn">Book Now</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="about-section">
+        <h2>Need a Custom Package?</h2>
+
+        <p>
+            Choose additional services according to
+            your requirements and plan your event
+            within your budget.
+        </p>
+
+        <a href="booking.html" class="btn">Make a Booking</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Eventify. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

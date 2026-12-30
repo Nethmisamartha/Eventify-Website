@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Eventify</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Eventify</h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button id="themeToggle" class="theme-btn">
+                Dark Mode
+            </button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Contact Us</h1>
+            <p>We are here to help you plan your perfect event.</p>
+        </div>
+    </section>
+
+    <section class="services">
+
+        <h2>Get In Touch</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>Our Address</h3>
+                <p>Colombo, Sri Lanka</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Phone Number</h3>
+                <p>+94 77 123 4567</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Email Address</h3>
+                <p>info@eventify.com</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="services">
+
+        <h2>Send Us a Message</h2>
+
+        <form class="booking-form" id="contactForm">
+
+            <label for="contactName">Your Name</label>
+            <input type="text" id="contactName"
+                   placeholder="Enter your name"
+                   minlength="3" required>
+
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail"
+                   placeholder="Enter your email" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject"
+                   placeholder="Enter subject"
+                   minlength="3" required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message"
+                      placeholder="Write your message here"
+                      minlength="10"
+                      required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+            <p id="contactStatus" role="status"
+               aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Eventify. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

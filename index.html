@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventify - Smart Event Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Eventify</h2>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <button id="themeToggle" class="theme-btn">
+                Dark Mode
+            </button>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION WITH TWO BACKGROUND VIDEOS -->
+
+    <section class="hero video-hero">
+
+        <video id="heroVideo"
+               autoplay
+               muted
+               playsinline
+               class="hero-video"
+               preload="auto">
+
+            <source src="videos/wedding.mp4" type="video/mp4">
+
+            Your browser does not support the video tag.
+
+        </video>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>Make Your Events Special</h1>
+
+            <p>
+                Plan your perfect event with Eventify.
+                Explore packages, calculate your budget
+                and create unforgettable memories.
+            </p>
+
+            <a href="packages.html" class="btn">
+                Explore Packages
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- EVENT IMAGE SLIDER -->
+
+    <section class="slider-section">
+
+        <h2>Our Event Gallery</h2>
+
+        <div class="slider-container">
+
+            <img id="sliderImage"
+                 src="https://images.unsplash.com/photo-1519741497674-611481863552"
+                 alt="Wedding Event">
+
+            <button id="prevBtn" class="slider-btn">❮</button>
+
+            <button id="nextBtn" class="slider-btn">❯</button>
+
+        </div>
+
+    </section>
+
+    <!-- OUR SERVICES -->
+
+    <section class="services">
+
+        <h2>Our Services</h2>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>Wedding Planning</h3>
+                <p>
+                    Make your special day unforgettable
+                    with our wedding planning services.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Birthday Parties</h3>
+                <p>
+                    Celebrate your birthday with
+                    beautiful decorations and events.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Corporate Events</h3>
+                <p>
+                    Organize professional corporate
+                    events with our expert team.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section">
+
+        <h2>Plan Your Dream Event</h2>
+
+        <p>
+            Eventify helps you organize events easily.
+            Choose your preferred package, manage
+            additional services and calculate your
+            estimated event budget.
+        </p>
+
+        <a href="booking.html" class="btn">
+            Book Your Event
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>&copy; 2026 Eventify. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
